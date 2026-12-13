@@ -3,13 +3,98 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
+    <meta name="description" content="AtulCodes — small, useful tools I build for things I actually use, including an automated D&D 5e character sheet.">
     <title>AtulCodes</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%238c2f2b'/><text x='16' y='22' font-family='Georgia,serif' font-size='18' font-weight='700' fill='%23f6f1e7' text-anchor='middle'>A</text></svg>">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <header class="site-header">
+        <div class="wrap header-inner">
+            <a class="brand" href="/">
+                <span class="brand-mark" aria-hidden="true">A</span>
+                AtulCodes
+            </a>
+            <nav class="site-nav" aria-label="Main">
+                <a href="#projects">Projects</a>
+                <a href="#about">About</a>
+            </nav>
+        </div>
+    </header>
+
     <main>
-        <h1>AtulCodes</h1>
-        <p>Website coming soon.</p>
+        <section class="hero wrap">
+            <p class="eyebrow">Hi, I'm Atul.</p>
+            <h1>I build small tools for the things I actually use.</h1>
+            <p class="lede">
+                Things I've made because I needed them, from tabletop tools to
+                whatever I'm tinkering with next.
+            </p>
+            <a class="button" href="#projects">See my projects <span aria-hidden="true">&darr;</span></a>
+        </section>
+
+        <section id="projects" class="projects wrap" aria-labelledby="projects-title">
+            <div class="section-head">
+                <h2 id="projects-title">Projects</h2>
+                <span class="count">1 live, more on the way</span>
+            </div>
+
+            <ol class="project-list">
+                <li>
+                    <a class="project featured" href="https://github.com/Dbugger78/dnd-5e-character-sheet" target="_blank" rel="noopener">
+                        <span class="project-num">01</span>
+                        <span class="project-body">
+                            <span class="project-title">D&amp;D Character Sheets</span>
+                            <span class="project-desc">
+                                An automated D&amp;D 5e character sheet for Google Sheets.
+                                Pick your race, class and gear from dropdowns and it works out
+                                the maths, then lays it all out ready to print.
+                            </span>
+                            <span class="tags">
+                                <span>Google Sheets</span>
+                                <span>5e (2014)</span>
+                                <span>v14</span>
+                                <span>View on GitHub</span>
+                            </span>
+                        </span>
+                        <span class="project-go" aria-hidden="true">&rarr;</span>
+                    </a>
+                </li>
+                <li>
+                    <div class="project upcoming">
+                        <span class="project-num">02</span>
+                        <span class="project-body">
+                            <span class="project-title">Next project</span>
+                            <span class="project-desc">Currently in the workshop.</span>
+                        </span>
+                    </div>
+                </li>
+            </ol>
+        </section>
+
+        <section id="about" class="about wrap" aria-labelledby="about-title">
+            <h2 id="about-title">About</h2>
+            <div class="about-grid">
+                <p>
+                    AtulCodes is where I put the things I make. Most of it starts because
+                    I needed something for myself, like a character sheet that doesn't
+                    make me do arithmetic mid-session.
+                </p>
+                <p>
+                    The code for my projects lives on GitHub, so you can see how
+                    everything works or grab a copy for yourself.
+                </p>
+            </div>
+        </section>
     </main>
+
+    <footer class="site-footer">
+        <div class="wrap footer-inner">
+            <span>&copy; <span id="year">2026</span> AtulCodes</span>
+            <a href="https://github.com/doublexmas3d-debug/AtulCodes">Source on GitHub</a>
+        </div>
+    </footer>
+
+    <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 </body>
 </html>
